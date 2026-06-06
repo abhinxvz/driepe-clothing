@@ -1,77 +1,77 @@
-# DRIEPE
-
-![Driepe Logo](frontend/public/logo.png)
-
-**Not an ordinary clothing brand. Not just an ordinary project.**
-
-Driepe is a high-performance full-stack fashion commerce platform focused on bold design, type-safe architecture, and production-grade infrastructure.
-
----
-
-## ⚙️ Tech Stack
-
-### Frontend
-- **Framework:** [Next.js 15](https://nextjs.org/) (App Router + Turbopack)
-- **Language:** [TypeScript](https://www.typescriptlang.org/) (Strict Mode)
-- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
-- **State Management:** [Zustand](https://github.com/pmndrs/zustand)
-- **Hosting:** [Vercel](https://vercel.com/)
-
-### Backend
-- **Runtime:** [Node.js](https://nodejs.org/)
-- **Framework:** [Express.js](https://expressjs.com/)
-- **Language:** [TypeScript](https://www.typescriptlang.org/)
-- **ORM:** [Prisma](https://www.prisma.io/)
-- **Hosting:** [Google Cloud Run](https://cloud.google.com/run)
-
-### Database, Media, Infra
-- **Database:** [PostgreSQL](https://www.postgresql.org/) on [Neon](https://neon.tech/)
-- **Media Storage:** [Cloudinary](https://cloudinary.com/)
-- **DNS / Security Layer:** [Cloudflare](https://www.cloudflare.com/)
-
-### Core Services (Highlight)
-- **Neon:** Serverless Postgres for production data
-- **Cloudinary:** Image/video optimization and delivery CDN
-- **Cloud Run:** Scalable backend container deployment
-- **Vercel:** Fast edge delivery for the storefront
+<div align="center">
+  <img src="frontend/public/logo.png" alt="driepe" width="200"/>
+  
+  # driepe
+  
+  not an ordinary clothing brand. not just an ordinary project.
+  
+  high-performance full-stack fashion commerce platform focused on bold design, type-safe architecture, and production-grade infrastructure.
+</div>
 
 ---
 
-## ✨ Core Features
+## tech stack
 
-- Brutalist-inspired modern storefront UI
-- Full product catalog with media-rich listings powered by Cloudinary
-- Secure auth and protected admin flows
-- Cart and checkout pipeline
-- Order tracking and management flows
-- API rate limiting and hardened security headers
-- Strict CORS + proxy-aware production setup
-- CI pipeline with linting and type checks on pull requests
-- Scalable deployment with Neon + Cloud Run + Vercel infrastructure
+<div align="center">
 
----
+### frontend
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-000000?style=for-the-badge&logo=react&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-## 👨‍💻 Developer
+### backend
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 
-Built by **Abhinav**  
-GitHub: [@abhinxvz](https://github.com/abhinxvz)
+### infrastructure
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-000000?style=for-the-badge&logo=neon&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
----
-
-## 🛡️ Production & Quality
-
-This repository uses a PR-first workflow with CI checks to keep `main` stable:
-
-- Backend and frontend validations in CI
-- Type checks and build checks before merge
-- Protected branch workflow for safer releases
+</div>
 
 ---
 
-## 🔐 Security Highlights
+## features
 
-- Strict CORS and allowed-origin strategy
-- API rate limiting for global and sensitive routes
-- `trust proxy` configuration for Cloudflare/GCP routing
-- Hardened HTTP headers using Helmet
-- JWT-based authentication with hashed credentials
+- brutalist-inspired modern storefront ui
+- full product catalog with media-rich listings powered by cloudinary
+- secure auth and protected admin flows
+- cart and checkout pipeline
+- order tracking and management flows
+- api rate limiting and hardened security headers
+- strict cors + proxy-aware production setup
+- ci pipeline with linting and type checks on pull requests
+- scalable deployment with neon + cloud run + vercel infrastructure
+
+---
+
+## security
+
+- strict cors and allowed-origin strategy
+- api rate limiting for global and sensitive routes
+- trust proxy configuration for cloudflare/gcp routing
+- hardened http headers using helmet
+- jwt-based authentication with hashed credentials
+
+---
+
+## developer
+
+built by **abhinav**  
+github: [@abhinxvz](https://github.com/abhinxvz)
+
+---
+
+<div align="center">
+  
+  made with code and caffeine
+  
+</div>
